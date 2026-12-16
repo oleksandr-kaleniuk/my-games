@@ -7,6 +7,7 @@ A collection of small browser games that work on a phone. Each game is a single 
 | Game | Folder | Description |
 |------|--------|-------------|
 | Word Trail | `games/word-trail/` | Swipe across neighbouring letters to make English words. When the round ends you see the words you missed, and you can tap any word for its definition. |
+| Spin Maze | `games/spin-maze/` | Race a cat to the cheese through a maze that rotates and flips, which trains mental rotation and planning. Levels get bigger and faster. |
 
 ## Playing
 
